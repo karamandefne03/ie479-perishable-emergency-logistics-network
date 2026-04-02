@@ -98,5 +98,5 @@ This project demonstrates:
 
 ---
 
-## 📌 Notes
+## Notes
 This project combines exact optimization (MILP) and heuristic methods to solve a real-world emergency logistics problem, reflecting practical industrial engineering applications.
